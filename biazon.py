@@ -1,19 +1,4 @@
-"""
-Animação "BIAZON" em pixels (blocos grandes)  ->  gera biazon.gif
 
-Sequência (ciclo completo, em loop):
-  1. Aparecer : o nome inteiro surge de uma vez, a intensidade sobe devagar (ease-in)
-  2. Brilho   : uma onda de brilho passa pelo nome e ele todo "carrega"
-  3. Explosão : cada quadradinho se solta e voa
-  4. Sumir    : as partículas somem até o vazio e tudo recomeça
-
-Visual (igual ao da cobrinha):
-  - fundo preto com pontinhos que piscam em ondas, nas cores do degradê
-  - quadradinhos arredondados com miolo suave e borda neon brilhante
-  - degradê do azul ciano (esquerda) ao roxo profundo (direita)
-
-Rodar:  py nome.py
-"""
 
 import math
 import random
